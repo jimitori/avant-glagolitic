@@ -1,0 +1,9 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M10 87.6431C10 98.8821 19.125 108.007 30.364 108.007C41.603 108.007 50.728 98.8821 50.728 87.6431C50.728 76.4041 41.603 67.2791 30.364 67.2791C19.125 67.2791 10 76.4041 10 87.6431Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M52 50L35 79" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M85 47.5L86.5 76.5" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M108.5 59.9172L88.9999 59.9172" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M10 27.717C10 36.391 17.042 43.434 25.716 43.434C34.39 43.434 41.432 36.391 41.432 27.717C41.432 19.043 34.39 12 25.716 12C17.042 12 10 19.043 10 27.717Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M72 92.717C72 101.391 79.042 108.434 87.716 108.434C96.39 108.434 103.432 101.391 103.432 92.717C103.432 84.043 96.39 77 87.716 77C79.042 77 72 84.043 72 92.717Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<rect x="63" y="17.6344" width="32" height="32" transform="rotate(-11.9656 63 17.6344)" stroke="black" stroke-width="12"/>
+</svg>

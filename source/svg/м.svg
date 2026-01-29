@@ -1,0 +1,9 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M40.7191 19H16.2341V43.485H40.7191V19Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M104.363 19H79.8781V43.485H104.363V19Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14 86.0859C14 94.0759 20.487 100.562 28.476 100.562C36.466 100.562 42.952 94.0759 42.952 86.0859C42.952 78.0959 36.465 71.6099 28.476 71.6099C20.486 71.6099 14 78.0959 14 86.0859Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M77.644 86.0859C77.644 94.0759 84.1311 100.562 92.1201 100.562C100.11 100.562 106.596 94.0759 106.596 86.0859C106.596 78.0959 100.109 71.6099 92.1201 71.6099C84.1301 71.6099 77.644 78.0959 77.644 86.0859Z" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M40.719 19H77.644" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M60.243 19V84.162" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M77.6441 86.0859H42.9531" stroke="black" stroke-width="12" stroke-miterlimit="10" stroke-linecap="square"/>
+</svg>
